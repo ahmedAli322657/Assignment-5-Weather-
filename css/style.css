@@ -1,0 +1,113 @@
+body{
+    background-color: #1E202B;
+}
+.navbar{
+    background-color: #1E202B;
+}
+.logo{
+    width: 200px;
+    color: #fff;
+}
+.logo img {
+    width: 50px;
+}
+.logo small{
+    font-size: 10px;
+}
+.logoText{
+    width: 230px;
+}
+.logoText h1{
+    font-size: 16px;
+}
+.nav-link{
+    padding: 5px 25px !important;
+    border-radius: 30px;
+    display: block;
+    font-size: 14px;
+    transition: all 0.5s;
+    color: #fff !important;
+}
+.linkStyle:hover{
+    outline: 2px solid #009AD8 ;
+    color: #009AD8 !important;
+    
+}
+/* /////////// */
+.findBtn{
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    bottom: 4px;
+    padding: 0 40px;
+    border-radius: 30px;
+    border: none;
+    background-color: #009AD8;
+    color: #fff;
+}
+.searchInput{
+    background-color: #1E202B;
+    border: none;
+}
+.searchInput::placeholder{
+    color: #757575;
+}
+.bgImg{
+    padding: 70px 0;
+    background-image: url(../imgs/imgi_7_banner.png);
+    background-repeat: no-repeat;
+}
+.status div{
+    font-size: 90px;
+    font-weight: 700;
+}
+.weatherDesc{
+    color:#009AD8;
+    margin: 20px 0;
+}
+.cardUpper{
+    background-color: #2D303D;
+}
+.cardLower{
+    padding: 30px 20px;
+    background-color: #323544;
+}
+.bodyBg{
+    background-color: transparent;
+}
+.f-h{
+    height: 400px;
+    
+}
+.cardUpper2{
+    background-color: #222530;
+}
+.cardLower2{
+    background-color: #262936;
+    padding: 50px 20px 10px;
+}
+.edit{
+    background-color:#323544 ;
+}
+.footer{
+    background-color: #262936;
+}
+
+.footericons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #1E202B;
+    color: #009AD8;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.footericons:hover {
+    color: #fff ;
+    background-color: #009AD8;
+}
